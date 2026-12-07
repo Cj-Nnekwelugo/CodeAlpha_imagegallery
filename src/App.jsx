@@ -123,6 +123,7 @@ function Gallery() {
           <a className="w-fit text-base font-semibold tracking-[-0.06em] text-[#20231f]" href="#home">
             stillframe<span className="text-[#82964d]">.</span>
           </a>
+           <span>Made by CJ, for image lovers.</span>
           <p>Made for the moments that stay.</p>
           <a className="w-fit transition-colors hover:text-[#20231f]" href="#home">Back to top ↑</a>
         </div>
